@@ -1,96 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-08-25",
-      "words": [
-        "amenable",
-        "tabescent"
-      ],
-      "sources": [
-        "gre",
-        "difficult"
-      ]
-    },
-    {
-      "date": "2026-08-26",
-      "words": [
-        "magnanimous",
-        "tegmen"
-      ],
-      "sources": [
-        "gre",
-        "difficult"
-      ]
-    },
-    {
-      "date": "2026-09-04",
-      "words": [
-        "harangue",
-        "palliate",
-        "nonpareil"
-      ],
-      "sources": [
-        "gre",
-        "gre",
-        "difficult"
-      ]
-    },
-    {
-      "date": "2026-09-05",
-      "words": [
-        "expatiate",
-        "syzygy"
-      ],
-      "sources": [
-        "gre",
-        "difficult"
-      ]
-    },
-    {
-      "date": "2026-09-06",
-      "words": [
-        "bombastic",
-        "interstitial"
-      ],
-      "sources": [
-        "gre",
-        "difficult"
-      ]
-    },
-    {
-      "date": "2026-09-12",
-      "words": [
-        "machination",
-        "perdition"
-      ],
-      "sources": [
-        "gre",
-        "difficult"
-      ]
-    },
-    {
-      "date": "2026-09-19",
-      "words": [
-        "protean",
-        "demulcent"
-      ],
-      "sources": [
-        "gre",
-        "difficult"
-      ]
-    },
-    {
-      "date": "2026-09-20",
-      "words": [
-        "quiescent",
-        "sigmoid"
-      ],
-      "sources": [
-        "gre",
-        "difficult"
-      ]
-    },
-    {
       "date": "2026-10-17",
       "words": [
         "equanimity",
@@ -122,9 +32,20 @@
         "gre",
         "difficult"
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "words": [
+        "mellifluous",
+        "claviger"
+      ],
+      "sources": [
+        "gre",
+        "difficult"
+      ]
     }
   ],
-  "last_sent_date": "2026-10-24",
+  "last_sent_date": "2026-12-03",
   "examples": {
     "impugn": {
       "sentence": "The investigator's findings impugn the defendant's alibi, casting serious doubt on his claim of innocence.",
@@ -865,6 +786,11 @@
       "sentence": "The old well at the town center was quaquaversal in design, with pathways radiating outward in every direction to accommodate visitors from all sides.",
       "model": "claude-haiku-4-5",
       "generated_at": "2026-10-24T13:51:40.002677+00:00"
+    },
+    "claviger": {
+      "sentence": "The ancient claviger stood at the temple gates, his ring of keys jingling as he unlocked the sacred chambers for the morning rituals.",
+      "model": "claude-haiku-4-5",
+      "generated_at": "2026-12-03T12:19:01.747464+00:00"
     }
   }
 }
